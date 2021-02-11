@@ -34,3 +34,7 @@ c. Design/Implementation
 
 d. Video Link
 e. Conclusion
+- i: What you learned form the ICP.
+- For this ICP I learned how to impalement three different methods, which are SVM, KNeighbor and Navies Bayes. Also, comparing the accuracy of each and find out why there is difference in the accuracies. 
+- ii: What are the challenges you have faced.
+- I had trouble at first splitting the dataset into the right categories before I could apply each method.  
