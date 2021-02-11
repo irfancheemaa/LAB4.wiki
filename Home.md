@@ -15,7 +15,7 @@ a. Description
 - k-nearest neighbor classier and classification problems using SVM and NB.
 
 b. Objective 
-The first objective of the lesson was to find the correlation between 'survived' (target column) and 'sex' for the Titanic use case mentioned in the lessons PowerPoints, and discuss if we should keep those features. 
+-The first objective of the lesson was to find the correlation between 'survived' (target column) and 'sex' for the Titanic use case mentioned in the lessons PowerPoints, and discuss if we should keep those features. 
 
 c. Design/Implementation 
 d. Video Link
