@@ -18,5 +18,19 @@ b. Objective
 - The first objective of the lesson was to find the correlation between 'survived' (target column) and 'sex' for the Titanic use case mentioned in the lessons PowerPoints, and discuss if we should keep those features. 
 
 c. Design/Implementation 
+- The following images contain the question that were answered and commented where it was necessary.
+- The first few images are for question 1. It shows the process how it was implemented and the results of the accuracy for SVM and KNeighbor classifier.  
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/1.PNG)
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/2.PNG)
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/3.PNG)
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/4.PNG)
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/5.PNG)
+
+- The images below are for question 2. The dataset was provided in canvas and a classification report was generated for Naïve Bayes method. 
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/6.PNG)
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/7.PNG)
+- The image below is for question 3. SVM method was applied and compared to Naïve Bayes to see which would give better accuracy. 
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/8.PNG)
+
 d. Video Link
 e. Conclusion
