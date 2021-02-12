@@ -43,7 +43,7 @@ c. Design/Implementation
 9. Support vector machine method is used to compare it with the previous method. 
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/9.PNG)
 d. Video Link
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=95d7a102-1680-4fe4-b3f4-accd016f4d86
 e. Conclusion
 - i: What you learned form the ICP.
 - For this ICP I learned how to impalement three different methods, which are SVM, KNeighbor and Navies Bayes. Also, comparing the accuracy of each and find out why there is difference in the accuracies. 
