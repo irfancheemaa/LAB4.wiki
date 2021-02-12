@@ -4,7 +4,7 @@ Two question were asked.
 
 First question pertaining whether to keep the features in question 1.
 
-- Yes, it would be ok to keep the feature because it allows us to know who survived based on the class they were in. The features could also be used to figure more about the data. 
+- Yes, it would be ok to keep the feature because it allows us to know who survived based on the gender. The features could also be used to figure more about the data. 
 
 Second question: algorithm you got better accuracy? Can you justify why?
 
