@@ -19,19 +19,29 @@ b. Objective
 
 c. Design/Implementation 
 - The following images contain the question that were answered and commented where it was necessary.
-- The first few images are for question 1. It shows the process how it was implemented and the results of the accuracy for SVM and KNeighbor classifier.  
+- The first few images are for question 1. It shows the process how it was implemented and the results of the accuracy for SVM and KNeighbor classifier.
+
+1.  The required files are opened using using pandas. 
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/1.PNG)
+2. Then the train data is checked for null files and correlation between 'sex' and 'survived' determined. 
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/2.PNG)
+3. Using seaborn to looking at the data visually. 
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/3.PNG)
+4. After combining the dataset, survived and passengerid is removed. 
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/4.PNG)
+5.The support vector machine and KNeighbor classifier are used to determine the accuracy of each. 
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/5.PNG)
 
-- The images below are for question 2. The dataset was provided in canvas and a classification report was generated for Naïve Bayes method. 
+- The images below are for question 2. 
+6. Glass dataset is opened and the data looked at to see what's inside. Also, assigning features to X variable and target to y variable.  
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/6.PNG)
+7. Then the X and y variables are passed into the train_test_split function. 
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/7.PNG)
-- The image below is for question 3. SVM method was applied and compared to Naïve Bayes to see which would give better accuracy. 
+8.The Navies Bayes model is fitted with the training dataset and predicted based on test
 ![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/8.PNG)
-
+- The image below is for question 3. SVM method was applied and compared to Naïve Bayes to see which would give better accuracy. 
+9. Support vector machine method is used to compare it with the previous method. 
+![](https://github.com/irfancheemaa/LAB4/blob/main/Screenshots/9.PNG)
 d. Video Link
 
 e. Conclusion
